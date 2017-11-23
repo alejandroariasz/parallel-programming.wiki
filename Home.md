@@ -8,7 +8,7 @@ The algorithm was tested using the images allocated in the img folder with resol
 
 ### 720px
 
-[[https://drive.google.com/open?id=1NVGB6orq5sqEWj-TI0OECcSqbRLDRmjk]]
+[[https://github.com/alejandroariasz/parallel-programming/huaariasza-dabaquerot/cuda/img/mario720.jpg]]
 
 ### 1080px
 
