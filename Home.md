@@ -1,3 +1,23 @@
 # parallel-programming
 
+implementations of blur effect using posix, openmp and cuda
+
+This project contains several implementations of blur algorithm used to test performance in parallel programming, in order to see the functionality go to the folder of the technique of interest (cuda, openmp, posix) and check the readme files.
+
+The algorithm was tested using the images allocated in the img folder with resolutions of 720px, 1080px and 4k.
+
+### 720px
+
+![](https://drive.google.com/open?id=1NVGB6orq5sqEWj-TI0OECcSqbRLDRmjk)
+
+### 1080px
+
+![](https://drive.google.com/file/d/1-0yU-wRA-T52XsQunRqqCrLZHKJLrMOf/view?usp=sharing)
+
+### 4k
+
+![](https://drive.google.com/open?id=1DdE-cHwL6tvfTx0I19DZrAYowreY7naO)
+
+
+
 
