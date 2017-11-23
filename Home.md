@@ -12,11 +12,11 @@ The algorithm was tested using the images allocated in the img folder with resol
 
 ### 1080px
 
-![](https://drive.google.com/file/d/1-0yU-wRA-T52XsQunRqqCrLZHKJLrMOf/view?usp=sharing)
+[[https://github.com/alejandroariasz/parallel-programming/huaariasza-dabaquerot/cuda/img/mario.jpg]]
 
 ### 4k
 
-![](https://drive.google.com/open?id=1DdE-cHwL6tvfTx0I19DZrAYowreY7naO)
+[[https://github.com/alejandroariasz/parallel-programming/huaariasza-dabaquerot/cuda/img/mario4k.jpg]]
 
 
 
